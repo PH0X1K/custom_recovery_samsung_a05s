@@ -1,4 +1,4 @@
-#
+ #
 # Copyright (C) 2024 The Android Open Source Project
 # Copyright (C) 2024 SebaUbuntu's TWRP device tree generator
 #
@@ -142,7 +142,7 @@ PLATFORM_VERSION := 16.1.0
 # Encryption & Misc
 #TW_INCLUDE_CRYPTO := false
 #TW_INCLUDE_CRYPTO_FBE := false
-TW_FORCE_KEYMASTER_VER := true
+#TW_FORCE_KEYMASTER_VER := true
 TW_INCLUDE_FBE_METADATA_DECRYPT := true
 BOARD_USES_METADATA_PARTITION := true
 BOARD_USES_QCOM_FBE_DECRYPTION := true
