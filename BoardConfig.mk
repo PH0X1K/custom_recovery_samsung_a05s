@@ -63,7 +63,7 @@ TARGET_KERNEL_CONFIG := a05s_defconfig
 TARGET_KERNEL_SOURCE := kernel/samsung/a05s
 
 BOARD_MKBOOTIMG_ARGS := \
---board=SRPWE03A002 \
+--board=SRPWF12A007 \
 --dtb_offset=0x01f00000 \
 --kernel_offset=0x00008000 \
 --ramdisk_offset=0x02000000 \
